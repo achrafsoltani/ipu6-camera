@@ -1,5 +1,7 @@
 # IPU6 Camera on Linux
 
+> **This project is archived, because recent systems no longer need it (December 2026).** The USBIO drivers have been part of the Linux kernel since version 6.18, and libcamera can now produce the image without Intel's Camera HAL. On the ThinkPad X1 Carbon Gen 12 listed below, the camera works on Kubuntu 26.04 (kernel 7.0, libcamera 0.7) with nothing from this repository installed. Firefox needs `media.webrtc.camera.allow-pipewire` set to `true` in `about:config`, and if the camera is missing after login, `systemctl --user restart wireplumber` brings it back. No other laptop has been tested. The scripts remain available for older systems, and were last tested on Ubuntu 24.04 with kernel 6.17.
+
 Enable the integrated camera on Intel Meteor Lake (14th Gen) laptops running Ubuntu/Debian.
 
 This fixes the camera on devices where the sensor is connected via the **Lattice USB-IO bridge** (USB `2ac1:20c9`) and the **Intel IPU6** image processing unit — a combination that requires multiple out-of-tree drivers and the Intel Camera HAL userspace stack.
